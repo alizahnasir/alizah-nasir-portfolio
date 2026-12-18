@@ -1,0 +1,15 @@
+﻿import fs from 'fs';
+import canvasPkg from 'canvas';
+const { createCanvas, Image, ImageData } = canvasPkg;
+globalThis.Image = Image;
+globalThis.ImageData = ImageData;
+const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
+const data = new Uint8Array(fs.readFileSync('C:/Users/ALIZAH/Downloads/Network_Technician_Career_Path_certificate_AlizahNasir0088.pdf'));
+const doc = await pdfjs.getDocument({ data, useSystemFonts: true, isEvalSupported: false }).promise;
+const page = await doc.getPage(1);
+const viewport = page.getViewport({ scale: 2 });
+const canvas = createCanvas(Math.ceil(viewport.width), Math.ceil(viewport.height));
+const ctx = canvas.getContext('2d');
+await page.render({ canvasContext: ctx, viewport }).promise;
+fs.writeFileSync('public/certificates/network-technician.png', canvas.toBuffer('image/png'));
+console.log('wrote network-technician', Math.round(viewport.width), Math.round(viewport.height));

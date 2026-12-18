@@ -1,0 +1,300 @@
+================================================================================
+ALIZAH NASIR — PORTFOLIO CONTENT EXPORT
+================================================================================
+
+--------------------------------------------------------------------------------
+SITE META
+--------------------------------------------------------------------------------
+Name: Alizah Nasir
+Short name: ALIZAH
+Page title: Alizah Nasir | CS Student, UI/UX & Graphic Designer
+Meta description: Portfolio of Alizah Nasir, BS Computer Science student at MAJU. Freelances in UI/UX and graphics, experiments in software, and is preparing for ICPC (International Collegiate Programming Contest) and GSoC (Google Summer of Code).
+University: Mohammad Ali Jinnah University (MAJU)
+Positioning: CS STUDENT. DESIGNER. EXPERIMENTING.
+Tagline: CS student. UI/UX & graphics freelance. Experimenting in software.
+
+Links:
+- LinkedIn: https://www.linkedin.com/in/alizahnasir
+- GitHub: https://github.com/alizahnasir
+- Instagram: https://www.instagram.com/alizahnasir_/
+- Email: alizahnasir1@gmail.com
+
+Nav: About | Work | Skills | Experience | Graphics | Certificates | Contact
+
+
+--------------------------------------------------------------------------------
+HERO
+--------------------------------------------------------------------------------
+Eyebrow: CS Student · Builder · Designer
+Heading: Hi, I'm Alizah Nasir
+Subheading: Designer & Developer
+Body: I build across the stack: frontend experiences people can feel, and backend systems that make them work. Lately I've also started exploring AI and machine learning, learning how models think while I keep building real projects.
+Badges: Frontend | Backend | Python | Next.js | ASP.NET | UI Design | AI / ML
+CTAs: View My Work | Let's Chat
+
+
+--------------------------------------------------------------------------------
+ABOUT
+--------------------------------------------------------------------------------
+Section title: I like figuring out how things work.
+
+Body:
+I'm a Computer Science student at MAJU, currently somewhere between writing code, designing things, and trying to understand what I can actually build with both.
+
+Most of my learning happens through projects. I like taking an idea, messing around with it, breaking things, and eventually getting it to work. I've worked on web and software projects, while design has been a big part of how I approach the things I build.
+
+Right now, I'm going back to the fundamentals. I'm preparing for ICPC (International Collegiate Programming Contest), exploring GSoC (Google Summer of Code) and open source, and spending more time on algorithms, data structures, and problem-solving. On the side, I've started exploring AI and machine learning because I want to understand what's happening beyond just using AI tools.
+
+I'm still figuring out exactly where I want to take all of this, but I know I want to keep building.
+
+Right now cards:
+01 — Getting Better at the Basics
+ICPC (International Collegiate Programming Contest) prep, algorithms, data structures, and a lot of problem-solving.
+
+02 — Looking Into Open Source
+Exploring GSoC (Google Summer of Code), getting comfortable with Git, and learning how real codebases are put together.
+
+03 — Going Down the AI/ML Rabbit Hole
+Learning the fundamentals and experimenting with AI/ML on the side.
+
+04 — Still Building Things
+Web projects, software experiments, and design work, mostly because I like seeing an idea become something real.
+
+Currently (side box):
+Studying: BS Computer Science · MAJU
+Building: Web & Software Projects
+Stack: Python · C++ · JavaScript
+Exploring: AI / Machine Learning
+Currently: ICPC (International Collegiate Programming Contest) · GSoC (Google Summer of Code)
+Creative: UI/UX · Graphic Design
+Leadership: Events · Community Initiatives
+
+
+--------------------------------------------------------------------------------
+PROJECTS
+--------------------------------------------------------------------------------
+Section title: Things I've built, and what they taught me.
+Section description: Coursework, concepts, and experiments. Open any project for why it mattered, how we approached it, and what it taught me.
+
+--- 01. FuelGuard ---
+Tagline: Measure Every Drop. Trust Every Fill.
+Category: Product landing · Entrepreneurship
+Summary: A product story about trust at the pump. It turns a familiar Pakistani frustration into a clear hardware and app concept people can understand in one scroll.
+Why it mattered: Filling up should be simple, but many drivers leave the pump unsure whether they got what they paid for. Without an independent reading, short-filling stays invisible, and that quiet doubt adds up for daily commuters and anyone running vehicles for work.
+How we approached it: We treated FuelGuard less like a gadget brochure and more like a proof story: show the pain first, then how a sensor at the tank can check the pump in real time, alert on mismatches, and keep a digital receipt. The landing walks that path so the idea feels useful before it feels technical.
+What we built: A dark, motion-led Next.js site with product presence, a clear how-it-works flow, and phone mockups for pairing, live liter tracking, fraud alerts, receipts, and fill history, plus waitlist CTAs that match a real go-to-market narrative.
+What it taught me: I learned that strong product work is storytelling with constraints: make a complex idea feel honest, visual, and worth believing, without pretending the hardware is already in every car.
+Tech: Next.js, React, Three.js, Tailwind CSS, Framer Motion, Vercel
+Collaborators: Alizah Nasir, Zehra Batool, Umama Ahmed, Nigam Siddiqui
+Demo: https://fuelguard-landing.vercel.app
+
+--- 02. Wallet App ---
+Tagline: Personal Expense Management System
+Category: Academic · DBMS
+Summary: A personal finance system built to answer a simple question clearly: where did my money go this month, and am I still inside my budget?
+Why it mattered: Most people know they spend, but not where. Scattered notes and messy sheets make it hard to see patterns, stick to limits, or trust the numbers once more than one person (or one busy month) is involved.
+How we approached it: We started from the data model, not the UI. Users, categories, transactions, budgets, tags, reports, and audit logs were designed with real relationships and isolation rules, then wrapped in an authenticated ASP.NET Core app so every screen reflects one person's finances accurately and privately.
+What we built: A full web app with signup that seeds default categories, a dashboard of income/expense/balance, category and transaction management, monthly budgets, searchable history, chart-backed reports, PDF/CSV export, and an audit trail of important changes.
+What it taught me: This is where database theory became practical for me: good schema design is what makes dashboards trustworthy. If the relationships are right, the product feels calm; if they're wrong, every chart lies.
+Tech: ASP.NET Core 8 MVC, C#, SQL Server, Entity Framework Core, Bootstrap 5, Syncfusion EJ2, JavaScript
+Collaborators: Alizah Nasir, Nigam Siddiqui, Mahnoor Abbasi, Sanjna
+Demo: (not deployed)
+
+--- 03. Volunteer Connect Pakistan ---
+Tagline: Serve your community. Shape the nation.
+Category: Civic web platform
+Summary: A civic platform for the gap between wanting to help and knowing where to show up. It connects people with verified opportunities across Pakistan.
+Why it mattered: Pakistan has no shortage of goodwill. What it often lacks is a trusted place to find it. Volunteer roles hide in group chats and scattered posts, NGOs struggle to recruit reliably, and urgent needs like blood requests lose precious time when the right people never hear about them.
+How we approached it: We designed the product around trust and fit: verified organizations, cause-based discovery, and matching by interest, location, and skills. Alongside that, we shaped flows for blood requests, emergency response, certificates, and separate experiences for volunteers, NGOs, hospitals, and universities.
+What we built: A live web platform with opportunity browsing and filters, civic storytelling on the home page, NGO-facing pathways, blood donation and emergency hubs, and volunteer-facing impact cues like hours, match scores, and certificates.
+What it taught me: Building for community taught me that UX is ethical work too. Clarity, verification, and mobile-first design aren't just polish. They're what turn good intentions into real participation.
+Tech: Web, Responsive UI, Product design
+Collaborators: Alizah Nasir, Nigam Siddiqui, Abdul Wasay, Mahnur Abbasi
+Demo: https://connect-pakistan-care.lovable.app/
+
+--- 04. Sakura Pathways ---
+Tagline: Experience Tokyo Unfiltered
+Category: Academic · Software Engineering
+Summary: A Tokyo travel experience designed to feel like planning a trip with intention, not scrolling another generic destination dump.
+Why it mattered: Travel sites often overwhelm people with lists and leave them with no clear path. For someone dreaming about Tokyo, that means landmarks, food, culture, and packages stay disconnected, so planning feels noisy instead of exciting.
+How we approached it: As a Software Engineering project, we built around a traveler's journey: discover places and experiences, choose a package (or design a custom one), then connect with confidence through secure accounts. Requirements, design, implementation, and testing stayed tied to that path instead of random pages.
+What we built: A deployed travel site with destination storytelling, landmarks and food sections, four package tiers including a custom option, authentication via Supabase, and connect/feedback flows for real traveler questions.
+What it taught me: I learned that software engineering isn't paperwork for its own sake. When the process stays close to the user's journey, the final product feels calmer, clearer, and more complete.
+Tech: HTML, CSS, JavaScript, Supabase, Vercel
+Collaborators: Alizah Nasir, Nigam Siddiqui, Mahnur Abbasi
+Demo: https://sakurapathways.vercel.app
+
+
+--------------------------------------------------------------------------------
+SKILLS
+--------------------------------------------------------------------------------
+Section title: What I can use, and what I'm still learning.
+Section description: No percentages or star ratings. Each skill carries a tag that says plainly where I stand with it, from frontend and backend to design, leadership, and early AI/ML.
+
+Legend:
+- Can use: Used it myself in projects or coursework.
+- Studying: Actively learning through classes or practice.
+- Exploring: Trying it out. Not independent proficiency yet.
+
+Frontend — Interfaces, motion, and product-facing web experiences.
+- HTML / CSS (can-use): Layout, responsive design, and polished visual structure.
+- JavaScript (can-use): Interactive UI behavior and client-side logic.
+- Next.js / React (can-use): Component-driven sites and product landing experiences.
+- Tailwind CSS (can-use): Fast, consistent styling systems for modern UIs.
+- Three.js / motion (exploring): Exploring richer interaction and 3D presentation on the web.
+
+Backend — APIs, data, and the systems that make products work.
+- ASP.NET Core (can-use): MVC apps, authentication, and structured server-side workflows.
+- SQL Server / EF Core (can-use): Relational data modeling, CRUD, and reporting in course projects.
+- Supabase (can-use): Hosted backend services for collaborative web projects.
+- API thinking (studying): Connecting frontend experiences to real data and services.
+
+Programming — Languages and foundations from coursework and practice.
+- Python (can-use): Scripts, problem-solving, and early AI/ML experiments.
+- C++ (can-use): Core programming and OOP through university courses.
+- C (studying): Lower-level programming foundations.
+- Data Structures & Algorithms (studying): Strengthening problem-solving and CS fundamentals.
+- Computer Networks (can-use): Hands-on topologies, VLANs, and Packet Tracer labs.
+
+Design — Visual systems for products, events, and campaigns.
+- UI / Visual Design (can-use): Clear interfaces and layouts for web and product stories.
+- Graphic Design (can-use): Posters, social graphics, and event identities.
+- Branding (can-use): Cohesive visual language across campaigns and teams.
+- Figma (studying): Actively building stronger interface design habits.
+- Canva (can-use): Fast production for social and event collateral.
+
+Tools — What I use to build, host, and collaborate.
+- Git / GitHub (can-use): Version control and collaboration on projects.
+- Vercel (can-use): Deploying and sharing web projects quickly.
+- Linux (studying): Comfortable enough for coursework and practice.
+- Cisco Packet Tracer (can-use): Network design and café hotspot lab work.
+
+AI / ML — A new track I'm building from solid basics into deeper exploration.
+- Machine Learning basics (can-use): Models, data, and evaluation. Foundations I can already work with.
+- Python for ML (can-use): Using Python as the entry point into ML experiments and practice.
+- AI-assisted building (exploring): Using AI tools to move faster while still learning the why.
+- Product + AI ideas (exploring): Thinking about where AI can support real student projects.
+
+Leadership — Events, teams, and community work that sits beside the code.
+- Event Management (can-use): Planning and running campus technology events end to end.
+- Team Coordination (can-use): Delegating work and keeping people aligned.
+- Community Building (can-use): GDGoC, TEDx, and campus collaborations.
+- Campaign Ops (can-use): Promotion, logistics, and delivery for real audiences.
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE
+--------------------------------------------------------------------------------
+Section title: Roles I've held, and what I did in them.
+Section description: Campus leadership and event roles alongside design work and technical experiments.
+
+1. Lead Organizer — GDG on Campus MAJU
+Period: October 2026 – Present
+Stage: Leadership
+Summary: Leading the campus developer community and organizing student-focused technology initiatives across technical, career, and community tracks.
+- Coordinate teams and delegate responsibilities across functional areas.
+- Plan and execute technical, career, community, and networking events.
+- Manage logistics, communication, branding, promotion, and execution.
+- Develop event concepts, proposals, sponsorship ideas, and campaigns.
+
+2. Women in Tech, Co-Lead — GDG on Campus MAJU
+Period: October 2025 – October 2026
+Stage: Leadership
+Summary: Coordinated initiatives supporting women in technology alongside the wider GDGoC leadership team.
+- Helped plan and execute community activities.
+- Managed tasks, timelines, and team coordination.
+- Supported engagement and event execution.
+
+3. Graphics Lead — GDG on Campus MAJU
+Period: October 2024 – October 2026
+Stage: Design
+Summary: Led visual content for campus technology events: posters, campaigns, speaker graphics, and cohesive event identities.
+- Designed promotional posters, social graphics, carousels, and campaigns.
+- Developed consistent visual identities for events.
+- Collaborated with organizers to translate concepts into visual systems.
+
+4. Event Management & Graphics Team Member — TEDxMAJU
+Period: November 2025 – April 2026
+Stage: Events
+Summary: Supported TEDxMAJU through promotional design, logistics, and event-day operations.
+- Designed social posters and promotional content.
+- Assisted with audience management and logistics.
+- Supported overall event experience execution.
+
+5. Head of Operations — Scientorious 2.0
+Period: Leadership / Volunteering
+Stage: Operations
+Summary: Led operations with a focus on team coordination, logistics, and smooth event execution.
+- Managed operational responsibilities across the event workflow.
+- Coordinated teams for reliable on-ground execution.
+
+
+--------------------------------------------------------------------------------
+GRAPHICS
+--------------------------------------------------------------------------------
+Section title: I also design for campus events.
+Section description: Branding and marketing side of things for GDGoC and TEDx. Not the main focus of this site, just work I enjoy doing in between everything else.
+
+Figma Bootcamp (GDGoC MAJU)
+Note: Posters and social graphics for the workshop.
+- Figma Bootcamp
+- Confused by Figma?
+- Figma Meme Grid
+- Figma Bootcamp Campaign
+
+AI & Prompt Sessions (GDGoC MAJU)
+Note: Event and speaker graphics for campus tech sessions.
+- Smart Tools, Smarter Minds
+- Meet the Speaker: Prompt to Product
+- Meet the Speaker: Beyond the Prompt
+
+GDGoC Team Branding (GDGoC MAJU)
+Note: Small branding pieces for the campus chapter.
+- Design Lead card
+- Core Team ID Series
+
+TEDxMAJU
+Note: Recruitment and promo graphics from the team.
+- Join the Team
+- Team Member card
+- Small Businesses Onboard
+
+
+--------------------------------------------------------------------------------
+CERTIFICATES
+--------------------------------------------------------------------------------
+Section title: A few things I've completed along the way.
+Section description: Courses and event certificates I'm happy to keep here. Not a long list yet, just the ones that actually happened.
+
+1. Linux Essentials
+Issuer: Cisco Networking Academy
+Date: Dec 2026
+Detail: Completed Linux Essentials through the Cisco Networking Academy program.
+File: /certificates/linux-essentials.pdf
+
+2. Introduction to Modern Database Systems (CS403)
+Issuer: Saylor Academy
+Date: June 2026
+Detail: Completed CS403: Introduction to Modern Database Systems with Saylor Academy.
+File: /certificates/dbms-cs403.pdf
+
+3. Networking Essentials
+Issuer: Cisco Networking Academy · NANOTECHX
+Date: Dec 2025
+Detail: Completed Networking Essentials through the Cisco Networking Academy program.
+File: /certificates/network-technician.pdf
+
+
+--------------------------------------------------------------------------------
+CONTACT
+--------------------------------------------------------------------------------
+Section title: Let's talk about a project, collaboration, or opportunity.
+Line: Got a design brief, collab, or opportunity? Say hi.
+Email: alizahnasir1@gmail.com
+LinkedIn: Alizah Nasir — https://www.linkedin.com/in/alizahnasir
+GitHub: @alizahnasir — https://github.com/alizahnasir
+Instagram: @alizahnasir_ — https://www.instagram.com/alizahnasir_/
+
+================================================================================
+END OF EXPORT
+================================================================================
